@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="doc-title">Bouma Roots - Soutiens & Expressions d'intérêt</title>
+    <!-- Chargement de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Couleurs du Branding Bouma Roots (Vert foncé élégant) */
+        body { font-family: 'Inter', sans-serif; background-color: #f0f4f8; }
+        .card-shadow { box-shadow: 0 10px 20px rgba(0, 0, 0, 0.07); }
+        .brand-color { background-color: #004d40; } 
+        .btn-primary { background-color: #004d40; transition: background-color 0.3s ease; }
+        .btn-primary:hover { background-color: #00382e; }
+        .focus-ring:focus { outline: 2px solid #004d40; outline-offset: 2px; }
+        
+        /* Boutons de langue */
+        .lang-btn {
+            transition: all 0.2s;
+            border: 1px solid #d1d5db;
+        }
+        .lang-btn.active {
+            background-color: #004d40;
+            color: white;
+            border-color: #004d40;
+        }
+    </style>
+</head>
+<body class="min-h-screen p-4 md:p-8">
+
+    <div class="max-w-4xl mx-auto space-y-8">
+        
+        <!-- EN-TÊTE -->
+        <header class="text-center py-6 bg-white rounded-xl card-shadow sticky top-0 z-20 border-b-4 border-[#004d40]">
+            <div class="flex flex-col md:flex-row justify-between items-center px-6">
+                <h1 class="text-2xl md:text-3xl font-extrabold text-gray-900 mb-4 md:mb-0" id="main-title">
+                    Bouma Roots - Soutiens & Expression d'intérêt
+                </h1>
+                
+                <!-- Sélecteur de Langue -->
+                <div class="flex space-x-2">
+                    <button class="lang-btn active px-4 py-1 rounded-full text-sm font-bold" onclick="setLanguage('fr')" id="btn-fr">FR</button>
+                    <button class="lang-btn px-4 py-1 rounded-full text-sm font-bold" onclick="setLanguage('en')" id="btn-en">EN</button>
+                </div>
+            </div>
+            
+            <!-- Navigation Rapide -->
+            <nav class="mt-4 flex justify-center space-x-4 md:space-x-8 text-sm md:text-lg font-medium border-t pt-4 mx-6">
+                <a href="#section-soutien" class="text-gray-700 hover:text-[#004d40] transition duration-200" id="nav-support">1. Soutenir le Projet</a>
+                <span class="text-gray-300">|</span>
+                <a href="#section-contact" class="text-gray-700 hover:text-[#004d40] transition duration-200" id="nav-partner">2. Demande de Partenariat</a>
+            </nav>
+        </header>
+
+        <!-- SECTION 1 : SOUTENIR LE PROJET -->
+        <section id="section-soutien" class="bg-white p-6 md:p-8 rounded-xl card-shadow border-l-4 border-amber-500 scroll-mt-40">
+            <h2 class="text-2xl md:text-3xl font-bold mb-6 text-gray-800 border-b pb-2" id="title-support">1. Soutenir le Projet Bouma Roots</h2>
+            <p class="text-lg mb-8 text-gray-700" id="desc-support">
+                Soutenez activement Bouma Roots en téléchargeant nos modèles de lettres ou en exprimant votre intérêt public.
+            </p>
+
+            <!-- 1.A Documents à Télécharger -->
+            <div class="mb-10 bg-amber-50 p-6 rounded-lg border border-amber-100">
+                <h3 class="text-xl font-semibold mb-2 text-amber-800 flex items-center" id="subtitle-downloads">
+                    Modèles de Lettres de Soutien (Téléchargement)
+                </h3>
+                <p class="mb-4 text-gray-700 text-sm md:text-base" id="instruction-email-prefix">
+                    <!-- Texte injecté dynamiquement (FR/EN) -->
+                </p>
+                <p class="mb-6 text-gray-700 text-sm md:text-base">
+                    <span id="email-prefix-extra"></span>
+                    <a href="mailto:info@boumaroots.org" class="font-bold text-[#004d40] underline">info@boumaroots.org</a>
+                </p>
+
+                <ul class="space-y-4">
+                    <!-- Soutien Institutionnel -->
+                    <li class="flex flex-col md:flex-row justify-between items-start md:items-center bg-white p-4 rounded shadow-sm">
+                        <div class="mb-3 md:mb-0">
+                            <p class="font-bold text-gray-800" id="doc-inst-title">Soutien institutionnel</p>
+                            <p class="text-sm text-gray-500" id="doc-inst-desc">Modèle pour organismes, entreprises et associations.</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <!-- FR -->
+                            <a href="https://docs.google.com/document/d/1eSGbSQ4LjASQrnT8ztTCEsPROQTVlyDsPq8YqN01EzQ/edit?usp=drive_link"
+                               target="_blank"
+                               class="text-sm font-medium px-4 py-2 bg-amber-600 text-white rounded hover:bg-amber-700 transition shadow"
+                               id="btn-download-inst">
+                                Télécharger (FR)
+                            </a>
+                            <!-- EN -->
+                            <a href="https://docs.google.com/document/d/1C7EcgqW5S90RxFq5RFhxt-4ddZB9ndOrr3XpEhqpbfM/edit?usp=sharing"
+                               target="_blank"
+                               class="text-sm font-medium px-4 py-2 bg-amber-600 text-white rounded hover:bg-amber-700 transition shadow"
+                               id="btn-download-inst-en">
+                                Download (EN)
+                            </a>
+                        </div>
+                    </li>
+                    
+                    <!-- Soutien Individuel -->
+                    <li class="flex flex-col md:flex-row justify-between items-start md:items-center bg-white p-4 rounded shadow-sm">
+                        <div class="mb-3 md:mb-0">
+                            <p class="font-bold text-gray-800" id="doc-indiv-title">Soutien individuel</p>
+                            <p class="text-sm text-gray-500" id="doc-indiv-desc">Modèle pour les particuliers et les citoyens.</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <!-- FR -->
+                            <a href="https://docs.google.com/document/d/18NoWwdvzYofJMkjxh5mourHuHVyZSGkJB3I8Xapp_5k/edit?usp=sharing"
+                               target="_blank"
+                               class="text-sm font-medium px-4 py-2 bg-amber-600 text-white rounded hover:bg-amber-700 transition shadow"
+                               id="btn-download-indiv">
+                                Télécharger (FR)
+                            </a>
+                            <!-- EN -->
+                            <a href="https://docs.google.com/document/d/1BXSVPk_bETSgKkD7_2dAbSl_rHOOs1RG9nNrhLYE35U/edit?usp=sharing"
+                               target="_blank"
+                               class="text-sm font-medium px-4 py-2 bg-amber-600 text-white rounded hover:bg-amber-700 transition shadow"
+                               id="btn-download-indiv-en">
+                                Download (EN)
+                            </a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- 1.B Pétition / Expression d'intérêt -->
+            <div>
+                <h3 class="text-xl font-semibold mb-4 text-gray-800 flex items-center" id="subtitle-pledge">
+                    Exprimer son Soutien Public (Expression d'Intérêt)
+                </h3>
+                
+                <!-- Utilisation de la même URL Formspree -->
+                <form id="pledgeForm" action="https://formspree.io/f/xzzowkvb" method="POST" class="space-y-4 p-6 bg-gray-50 rounded-lg border border-gray-200">
+                    <!-- Champs cachés pour Formspree et identification -->
+                    <input type="hidden" name="form_type" value="Pétition / Soutien Public">
+                    <input type="hidden" name="language" id="pledge_lang_input" value="fr">
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label for="pledge-name" class="block text-sm font-medium text-gray-700" id="label-pledge-name">Nom / Pseudo</label>
+                            <input type="text" name="name" id="pledge-name" required class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded shadow-sm focus-ring">
+                        </div>
+                        <div>
+                            <label for="pledge-email" class="block text-sm font-medium text-gray-700" id="label-pledge-email">Email (non public)</label>
+                            <input type="email" name="_replyto" id="pledge-email" required class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded shadow-sm focus-ring">
+                        </div>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label for="pledge-profession" class="block text-sm font-medium text-gray-700" id="label-pledge-prof">Profession / Organisation (Optionnel)</label>
+                            <input type="text" name="profession_organisation" id="pledge-profession" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded shadow-sm focus-ring">
+                        </div>
+                        <div>
+                            <label for="pledge-country" class="block text-sm font-medium text-gray-700" id="label-pledge-country">Pays / Région (Optionnel)</label>
+                            <input type="text" name="country" id="pledge-country" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded shadow-sm focus-ring">
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <input id="pledge-consent" name="consent" type="checkbox" required class="h-4 w-4 mt-1 text-[#004d40] border-gray-300 rounded focus:ring-[#004d40]">
+                        <label for="pledge-consent" class="ml-2 text-sm text-gray-700" id="label-pledge-consent">Je confirme mon soutien public au projet Bouma Roots.</label>
+                    </div>
+
+                    <!-- DISCLAIMER LÉGAL -->
+                    <p class="text-xs text-gray-500 italic" id="disclaimer-pledge">
+                        Toute signature de soutien ainsi que la fourniture d'information sur ce formulaire constitue une simple expression de soutien et n'a aucune portée légale ou contractuelle.
+                    </p>
+
+                    <button type="submit" class="w-full py-2 px-4 border border-transparent rounded-lg text-sm font-semibold text-white btn-primary hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#004d40]" id="btn-submit-pledge">
+                        J'exprime mon Soutien
+                    </button>
+                    
+                    <div id="statusMessagePledge" class="hidden p-3 rounded text-center font-medium"></div>
+                </form>
+            </div>
+        </section>
+
+        <!-- SECTION 2 : DEMANDE DE PARTENARIAT -->
+        <section id="section-contact" class="bg-white p-6 md:p-8 rounded-xl card-shadow border-l-4 border-gray-400 scroll-mt-40">
+            <h2 class="text-2xl md:text-3xl font-bold mb-6 text-gray-800 border-b pb-2" id="title-contact">2. Demande de Partenariat</h2>
+            <p class="mb-6 text-gray-600" id="desc-contact">
+                Veuillez remplir ce formulaire pour toute demande de collaboration ou d'information approfondie sur le projet Bouma Roots.
+            </p>
+            
+            <!-- Utilisation de la même URL Formspree -->
+            <form id="contactForm" action="https://formspree.io/f/xzzowkvb" method="POST" class="space-y-6">
+                
+                <!-- Champs cachés pour Formspree et identification -->
+                <input type="hidden" name="form_type" value="Demande de Partenariat détaillée">
+                <input type="hidden" name="language" id="contact_lang_input" value="fr">
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div>
+                        <label for="nom" class="block text-sm font-medium text-gray-700" id="label-nom">Nom</label>
+                        <input type="text" name="nom" id="nom" required class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded shadow-sm focus-ring">
+                    </div>
+                    <div>
+                        <label for="prenom" class="block text-sm font-medium text-gray-700" id="label-prenom">Prénom</label>
+                        <input type="text" name="prenom" id="prenom" required class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded shadow-sm focus-ring">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700" id="label-email">Email</label>
+                        <input type="email" name="_replyto" id="email" required class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded shadow-sm focus-ring">
+                    </div>
+                    <div>
+                        <label for="organisation" class="block text-sm font-medium text-gray-700" id="label-org">Organisation</label>
+                        <input type="text" name="organisation" id="organisation" required class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded shadow-sm focus-ring">
+                    </div>
+                </div>
+
+                <div>
+                    <label for="pays" class="block text-sm font-medium text-gray-700" id="label-pays">Pays / Région</label>
+                    <input type="text" name="pays" id="pays" class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded shadow-sm focus-ring">
+                </div>
+
+                <div>
+                    <label for="objet" class="block text-sm font-medium text-gray-700" id="label-objet">Objet de la demande</label>
+                    <select id="objet" name="objet" required class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded shadow-sm focus:ring-green-500 focus:border-green-500">
+                        <!-- Options remplies par JS -->
+                    </select>
+                </div>
+
+                <div>
+                    <label for="message" class="block text-sm font-medium text-gray-700" id="label-message">Message</label>
+                    <textarea name="message" id="message" rows="4" required class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded shadow-sm focus-ring"></textarea>
+                </div>
+                
+                <!-- DISCLAIMER LÉGAL -->
+                <p class="text-xs text-gray-500 italic" id="disclaimer-contact">
+                    Toute signature de soutien ainsi que la fourniture d'information sur ce formulaire constitue une simple expression de soutien et n'a aucune portée légale ou contractuelle.
+                </p>
+
+                <div>
+                    <button type="submit" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-lg shadow-md text-base font-semibold text-white btn-primary hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#004d40]" id="btn-submit-contact">
+                        Envoyer la Demande
+                    </button>
+                </div>
+
+                <div id="statusMessageContact" class="hidden p-3 rounded text-center font-medium"></div>
+            </form>
+        </section>
+        
+        <footer class="text-center text-sm text-gray-500 py-8 border-t">
+            &copy; 2024 Bouma Roots. All rights reserved.
+        </footer>
+
+    </div>
+
+    <script>
+        // Dictionnaire de traductions
+        const content = {
+            fr: {
+                mainTitle: "Bouma Roots - Soutiens & Expressions d'intérêt",
+                navSupport: "1. Soutenir le Projet",
+                navPartner: "2. Demande de Partenariat",
+                
+                // Section 1
+                docTitle: "Bouma Roots - Soutiens & Expression d'intérêt",
+                titleSupport: "1. Soutenir le Projet Bouma Roots",
+                descSupport: "Soutenez activement Bouma Roots en téléchargeant nos modèles de lettres ou en exprimant votre intérêt public.",
+                subtitleDownloads: "Modèles de lettres de soutien (téléchargement)",
+                instructionEmailPrefix: "Afin de faciliter la mobilisation des institutions, organisations internationales et personnalités publiques, les modèles ci-dessous proposent un format officiel permettant d’exprimer un soutien structuré et conforme aux standards internationaux. Ces lettres appuient la candidature de Bouma Roots dans le cadre du programme ASP de l’ICANN et de la procédure gTLD 2026, en renforçant la légitimité et la reconnaissance institutionnelle du projet.",
+                emailPrefixExtra: "Une fois complétées et signées, veuillez envoyer les lettres à : ",
+                docInstTitle: "Soutien institutionnel",
+                docInstDesc: "Modèle pour organismes, entreprises et associations.",
+                docIndivTitle: "Soutien individuel",
+                docIndivDesc: "Modèle pour les particuliers et les citoyens.",
+                btnDownloadFR: "Télécharger (FR)",
+                btnDownloadEN: "Download (EN)",
+                
+                subtitlePledge: "Exprimer son soutien public (expression d'Intérêt)",
+                labelPledgeName: "Nom / Pseudo",
+                labelPledgeEmail: "Email (non public)",
+                labelPledgeProf: "Profession / Organisation (Optionnel)",
+                labelPledgeCountry: "Pays / Région (Optionnel)",
+                labelPledgeConsent: "Je confirme mon soutien public au projet Bouma Roots.",
+                btnSubmitPledge: "J'exprime mon soutien",
+                
+                // Section 2
+                titleContact: "2. Demande de partenariat",
+                descContact: "Veuillez remplir ce formulaire pour toute demande de collaboration ou d'information approfondie sur le projet Bouma Roots.",
+                labelNom: "Nom",
+                labelPrenom: "Prénom",
+                labelEmail: "Email",
+                labelOrg: "Organisation",
+                labelPays: "Pays / Région",
+                labelObjet: "Objet de la demande",
+                labelMessage: "Message",
+                btnSubmitContact: "Envoyer la Demande",
+                
+                // Commun
+                disclaimer: "Toute signature de soutien ainsi que la fourniture d'information sur ce formulaire constitue une simple expression de soutien et n'a aucune portée légale ou contractuelle.",
+                statusSending: "Envoi en cours...",
+                statusSuccess: "Merci ! Votre demande a été envoyée avec succès.",
+                statusError: "Une erreur est survenue. Veuillez réessayer.",
+                
+                // Options du Select
+                objetOptions: [
+                    "Sélectionnez un sujet",
+                    "Partenariat institutionnel",
+                    "Lettre de soutien ICANN",
+                    "Partenariat technique",
+                    "Investissement",
+                    "Média / Presse",
+                    "Autre"
+                ],
+                placeholders: {
+                    nom: "Votre nom",
+                    prenom: "Votre prénom",
+                    email: "adresse@email.com",
+                    org: "Nom de l'organisation",
+                    pays: "Ex: Cameroun, France...",
+                    message: "Votre message...",
+                    pledgeProf: "Ex: Développeur, Mairie de Yaoundé...",
+                    pledgeCountry: "Ex: France, Cameroun..."
+                }
+            },
+            en: {
+                mainTitle: "Bouma Roots - Support & Expression of Interest",
+                navSupport: "1. Support the Project",
+                navPartner: "2. Partnership Request",
+                
+                // Section 1
+                docTitle: "Bouma Roots - Support & Expression of Interest",
+                titleSupport: "1. Support the Bouma Roots Project",
+                descSupport: "Actively support Bouma Roots by downloading our letter templates or by expressing your public interest.",
+                subtitleDownloads: "Official Support Letter Templates (Download)",
+                instructionEmailPrefix: "To facilitate the engagement of institutions, international organizations and public figures, the templates below provide an official format for expressing structured support in line with international standards. These letters reinforce the institutional credibility of the Bouma Roots application within the ICANN ASP and the 2026 gTLD program.",
+                emailPrefixExtra: "Once completed and signed, please send the letters to: ",
+                docInstTitle: "Institutional Support",
+                docInstDesc: "Template for organizations, companies, and associations.",
+                docIndivTitle: "Individual Support",
+                docIndivDesc: "Template for individuals and citizens.",
+                btnDownloadFR: "Download (FR)",
+                btnDownloadEN: "Download (EN)",
+                
+                subtitlePledge: "Express Public Support (expression of Interest)",
+                labelPledgeName: "Name / Nickname",
+                labelPledgeEmail: "Email (non-public)",
+                labelPledgeProf: "Profession / Organization (optional)",
+                labelPledgeCountry: "Country / Region (Optional)",
+                labelPledgeConsent: "I confirm my public support for the Bouma Roots project.",
+                btnSubmitPledge: "Express my support",
+                
+                // Section 2
+                titleContact: "2. Partnership Request",
+                descContact: "Please fill out this form for any collaboration request or in-depth information about the Bouma Roots project.",
+                labelNom: "Last Name",
+                labelPrenom: "First Name",
+                labelEmail: "Email",
+                labelOrg: "Organization",
+                labelPays: "Country / Region",
+                labelObjet: "Subject",
+                labelMessage: "Message",
+                btnSubmitContact: "Send Request",
+                
+                // Commun
+                disclaimer: "Any signature of support or the provision of information on this form constitutes a simple expression of support and carries no legal or contractual implication.",
+                statusSending: "Sending...",
+                statusSuccess: "Thank you! Your request has been sent successfully.",
+                statusError: "An error occurred. Please try again.",
+                
+                // Options du Select
+                objetOptions: [
+                    "Select a subject",
+                    "Institutional partnership",
+                    "ICANN Support Letter",
+                    "Technical partnership",
+                    "Investment",
+                    "Media / Press",
+                    "Other"
+                ],
+                placeholders: {
+                    nom: "Your last name",
+                    prenom: "Your first name",
+                    email: "address@email.com",
+                    org: "Organization name",
+                    pays: "Ex: Cameroon, France...",
+                    message: "Your message...",
+                    pledgeProf: "Ex: Developer, Yaoundé City Hall...",
+                    pledgeCountry: "Ex: France, Cameroon..."
+                }
+            }
+        };
+
+        let currentLang = 'fr';
+
+        function setLanguage(lang) {
+            currentLang = lang;
+            const t = content[lang];
+            
+            // Mise à jour des boutons et du titre de la page
+            document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+            document.getElementById('doc-title').innerText = t.docTitle;
+            
+            // Mise à jour des champs cachés
+            document.getElementById('pledge_lang_input').value = lang;
+            document.getElementById('contact_lang_input').value = lang;
+
+            // Mise à jour Textes Statiques
+            document.getElementById('main-title').innerText = t.mainTitle;
+            document.getElementById('nav-support').innerText = t.navSupport;
+            document.getElementById('nav-partner').innerText = t.navPartner;
+            
+            document.getElementById('title-support').innerText = t.titleSupport;
+            document.getElementById('desc-support').innerText = t.descSupport;
+            document.getElementById('subtitle-downloads').innerText = t.subtitleDownloads;
+
+            // Texte explicatif + ligne email
+            document.getElementById('instruction-email-prefix').innerText = t.instructionEmailPrefix;
+            document.getElementById('email-prefix-extra').innerText = t.emailPrefixExtra;
+            
+            document.getElementById('doc-inst-title').innerText = t.docInstTitle;
+            document.getElementById('doc-inst-desc').innerText = t.docInstDesc;
+            document.getElementById('doc-indiv-title').innerText = t.docIndivTitle;
+            document.getElementById('doc-indiv-desc').innerText = t.docIndivDesc;
+            
+            // Boutons de téléchargement : textes FR/EN cohérents
+            document.getElementById('btn-download-inst').innerText = t.btnDownloadFR;
+            document.getElementById('btn-download-inst-en').innerText = t.btnDownloadEN;
+            document.getElementById('btn-download-indiv').innerText = t.btnDownloadFR;
+            document.getElementById('btn-download-indiv-en').innerText = t.btnDownloadEN;
+
+            document.getElementById('subtitle-pledge').innerText = t.subtitlePledge;
+            document.getElementById('label-pledge-name').innerText = t.labelPledgeName;
+            document.getElementById('label-pledge-email').innerText = t.labelPledgeEmail;
+            
+            // Champs soutien public
+            document.getElementById('label-pledge-prof').innerText = t.labelPledgeProf;
+            document.getElementById('label-pledge-country').innerText = t.labelPledgeCountry;
+            
+            document.getElementById('label-pledge-consent').innerText = t.labelPledgeConsent;
+            document.getElementById('btn-submit-pledge').innerText = t.btnSubmitPledge;
+            
+            document.getElementById('title-contact').innerText = t.titleContact;
+            document.getElementById('desc-contact').innerText = t.descContact;
+            document.getElementById('label-nom').innerText = t.labelNom;
+            document.getElementById('label-prenom').innerText = t.labelPrenom;
+            document.getElementById('label-email').innerText = t.labelEmail;
+            document.getElementById('label-org').innerText = t.labelOrg;
+            document.getElementById('label-pays').innerText = t.labelPays;
+            document.getElementById('label-objet').innerText = t.labelObjet;
+            document.getElementById('label-message').innerText = t.labelMessage;
+            document.getElementById('btn-submit-contact').innerText = t.btnSubmitContact;
+            
+            // Disclaimers
+            document.getElementById('disclaimer-pledge').innerText = t.disclaimer;
+            document.getElementById('disclaimer-contact').innerText = t.disclaimer;
+
+            // Placeholders
+            document.getElementById('pledge-name').placeholder = t.placeholders.nom;
+            document.getElementById('pledge-email').placeholder = t.placeholders.email;
+            document.getElementById('pledge-profession').placeholder = t.placeholders.pledgeProf;
+            document.getElementById('pledge-country').placeholder = t.placeholders.pledgeCountry;
+
+            document.getElementById('nom').placeholder = t.placeholders.nom;
+            document.getElementById('prenom').placeholder = t.placeholders.prenom;
+            document.getElementById('email').placeholder = t.placeholders.email;
+            document.getElementById('organisation').placeholder = t.placeholders.org;
+            document.getElementById('pays').placeholder = t.placeholders.pays;
+            document.getElementById('message').placeholder = t.placeholders.message;
+
+            // Mise à jour du Select "Objet"
+            const select = document.getElementById('objet');
+            const selectedValue = select.value; 
+            select.innerHTML = "";
+            t.objetOptions.forEach(opt => {
+                const option = document.createElement("option");
+                option.text = opt;
+                option.value = opt;
+                select.add(option);
+            });
+            select.value = selectedValue;
+        }
+
+        // Gestionnaire de soumission unique pour les deux formulaires
+        const handleFormSubmit = async (e) => {
+            e.preventDefault();
+            const form = e.target;
+            const statusDiv = form.querySelector('[id^="statusMessage"]');
+            const lang = currentLang; 
+            const t = content[lang];
+            
+            statusDiv.className = "p-3 rounded text-center font-medium bg-blue-100 text-blue-800 mt-4";
+            statusDiv.classList.remove('hidden');
+            statusDiv.innerText = t.statusSending;
+
+            try {
+                const response = await fetch(form.action, {
+                    method: 'POST',
+                    body: new FormData(form),
+                    headers: { 'Accept': 'application/json' }
+                });
+
+                if (response.ok) {
+                    form.reset();
+                    statusDiv.className = "p-3 rounded text-center font-medium bg-green-100 text-green-800 mt-4";
+                    statusDiv.innerText = t.statusSuccess;
+                } else {
+                    statusDiv.className = "p-3 rounded text-center font-medium bg-red-100 text-red-800 mt-4";
+                    statusDiv.innerText = t.statusError;
+                }
+            } catch (error) {
+                statusDiv.className = "p-3 rounded text-center font-medium bg-red-100 text-red-800 mt-4";
+                statusDiv.innerText = t.statusError;
+            }
+        };
+
+        // Initialisation et Attachement des Listeners
+        document.addEventListener('DOMContentLoaded', () => {
+            // Langue par défaut (FR)
+            setLanguage('fr'); 
+
+            // Gestion soumission
+            document.getElementById('pledgeForm').addEventListener('submit', handleFormSubmit);
+            document.getElementById('contactForm').addEventListener('submit', handleFormSubmit);
+        });
+    </script>
+</body>
+</html>
